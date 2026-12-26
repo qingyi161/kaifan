@@ -1,6 +1,6 @@
 // 第一次打開時把整個程式存進手機或電腦，之後沒有網路也能開。
 // 有新版本時先在背後抓好，下次打開就換上，所以網路再慢也不用等。
-const NAME = 'kaifan-838e918ae2';
+const NAME = 'kaifan-61b15b2bad';
 const FILES = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-mask.png', 'icon-apple.png'];
 
 addEventListener('install', e => e.waitUntil(
